@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+python-multipart
+sqlalchemy
+psycopg2-binary
+python-dotenv
+openai-whisper
+groq
+pydantic-settings
+ffmpeg-python
+pyannote.audio
+torch
+torchaudio
